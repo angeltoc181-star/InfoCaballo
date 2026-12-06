@@ -1,0 +1,4 @@
+name: InfoCaballo
+version: '1.0'
+main: com.filips.infocaballo.InfoCaballo
+api-version: '26.3'
